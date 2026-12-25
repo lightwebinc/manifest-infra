@@ -12,6 +12,8 @@ counterpart of the
 [`charts/shard-manifest`](https://github.com/lightwebinc/charts/tree/main/charts/shard-manifest)
 Kubernetes chart.
 
+![An operator runs manifest-infra to deploy shard-manifest nodes that announce the shard manifest to the beacon group, where proxies and listeners read it](docs/figures/manifest-nodes.svg)
+
 ```text
 shard-manifest  ──multicast──▶  FF05::B:FFFD (beacon group)
 (this repo deploys)
