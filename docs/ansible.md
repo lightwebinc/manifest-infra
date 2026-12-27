@@ -73,6 +73,7 @@ when `manifest_successor_generation_id` is non-empty.
 
 | Variable | Default | Notes |
 |---|---|---|
+| `egress_hoplimit` | `1` | IPv6 multicast hop limit of manifests; raise it to cross routers. |
 | `iface` | `""` | Egress interface; SHOULD be set per-host to avoid auto-pick surprises. |
 | `manifest_port` | `9001` | UDP destination port. |
 | `manifest_scope` | `site` | Comma list of `link,site,org,global`. |

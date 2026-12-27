@@ -34,6 +34,7 @@ shard_bits: 2                           # 0..12; MUST match the rest of the netw
 # ------------------------------------------------------------
 # Network
 # ------------------------------------------------------------
+egress_hoplimit: 1                      # IPv6 multicast hop limit of manifests; raise to cross routers
 iface: ""                               # egress interface; empty = first non-loopback global IPv6 iface
 manifest_port: 9001                     # UDP destination port on the beacon group
 manifest_scope: "site"                  # comma list: link, site, org, global
