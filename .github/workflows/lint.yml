@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   ansible:
-    uses: lightwebinc/ci/.github/workflows/ansible-lint.yml@5de03747eaeb8385fde504087a3e78c0e221d2df # v0.8.1
+    uses: lightwebinc/ci/.github/workflows/ansible-lint.yml@d4d5392941ee3bb7fef52546917e253deb011ae1 # v0.8.4
     with:
       # Collections come from their GitHub release tags, not galaxy.ansible.com, so a
       # Galaxy outage cannot fail lint. --no-deps keeps the resolver off Galaxy;
